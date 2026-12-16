@@ -7,3 +7,11 @@ If you are traveling less than or equal to the speed limit, return "Not Speeding
 If you are traveling 5 KPH or less over the speed limit, return "Warning".
 If you are traveling more than 5 KPH over the speed limit, return "Ticket".
 '''
+def speed_check(speed_mph, speed_limit_kph):
+    speed_kph = speed_mph * 1.60934
+    if speed_kph <= speed_limit_kph:
+        return "Not Speeding"
+    elif speed_kph <= speed_limit_kph + 5:
+        return "Warning"
+    else:   
+        return "Ticket"         
